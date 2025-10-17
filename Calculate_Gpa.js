@@ -3,7 +3,6 @@ const input = require("prompt-sync")();
 const grade = input("Enter your grade (A+, A, A-, B, C, D, F): ").trim().toUpperCase();
 
 let gpa;
-
 switch (grade) {
   case "A+":
     gpa = 4.0;

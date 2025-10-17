@@ -1,14 +1,15 @@
 const input = require("prompt-sync")();
+
 const busTicket = {
   adult: 1200,
   female: 700,
-  child: 300,
+  child: 300
 };
 
 const trainTicket = {
   adult: 800,
   female: 400,
-  child: 200,
+  child: 200
 };
 // Function that calculate the ticket price based on ticker Number;
 function totalTicketPrice(totalTicketNumber, characterInput, vehicles) {
